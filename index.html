@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="shortcut icon" href="./porsche-logo.svg" type="image/x-icon" />
+    <title>Porsche Taycan</title>
+  </head>
+  <body>
+    <header>
+      <div class="header__menu">
+        <a class="header__a" href="#">
+          <img class="trilinear" src="./icons/menu-icon.svg" alt="trilinear" />
+          <p class="p__menu">Menú</p>
+        </a>
+      </div>
+
+      <div class="header__logo">
+        <img class="img__logoescudo" src="./porsche-logo_svgstack_com_33531768911315.svg" alt="porsche" />
+      </div>
+
+      <div class="header__user">
+        <img class="user" src="./icons/user-icon.svg" alt="usuario" />
+      </div>
+    </header>
+
+    <main>
+      <div class="hero__video">
+        <video
+          class="video__taycan"
+          src="./videos/video_fondo.mp4"
+          autoplay
+          muted
+          loop
+        ></video>
+        <div class="hero__texto">
+          <img class="taycan__logo" src="./taycan_logo.svg" alt="logoTaycan" />
+        </div>
+      </div>
+
+      <section class="selector">
+        <div class="coche" id="coche">
+          <img
+            id="cocheLateral"
+            class="img__coche"
+            src="./cars/models/taycan-berlina.avif"
+            alt="berlina"
+          />
+        </div>
+
+        <div class="text__container">
+          <div class="modelo">
+            <button class="model__selector" data-model="Berlina" onclick="cambiarCoche('Berlina')">Berlina Deportiva</button>
+            <button class="model__selector" data-model="Sport" onclick="cambiarCoche('Sport')">Sport Turismo</button>
+            <button class="model__selector" data-model="Cross" onclick="cambiarCoche('Cross')">Cross Turismo</button>
+          </div>
+
+          <div class="texto__inferior">
+            <h2>Taycan</h2>
+
+            <p class="p__inf">Eléctrico</p>
+
+            <p class="precio" id="precio">Desde EUR 106.252,00 PVP Recomendado<sup>1</sup></p>
+
+            <div class="botones">
+              <button class="boton__cambiar">Cambiar modelo</button>
+              <button class="boton__config">Configuar</button>
+              <button class="boton__semi">
+                Comprar vehículos nuevos y de ocasión
+              </button>
+            </div>
+
+            <div class="datos">
+              <p class="p__datos" id="datosElectricos">
+                Consumo eléctrico combinado - WLTP* (intervalo modelo): 19,4 –
+                16,7 kWh/100 km, Consumo eléctrico bajo - WLTP* (intervalo
+                modelo): 16,6 – 14,4 kWh/100 km, Consumo eléctrico medio - WLTP*
+                (intervalo modelo): 16,6 – 13,8 kWh/100 km, Consumo eléctrico
+                alto - WLTP* (intervalo modelo): 17,6 – 14,2 kWh/100 km, Consumo
+                eléctrico muy alto - WLTP* (intervalo modelo): 22,8 – 18,2
+                kWh/100 km, Autonomía eléctrica en ciudad - WLTP* (intervalo
+                modelo): 593 – 824 km, Autonomía eléctrica combinado - WLTP*
+                (intervalo modelo): 521 – 680 km, Emisiones CO2 combinado
+                (Gasolina y BEV)/ combinado ponderado (PHEV) - WLTP* (intervalo
+                modelo): 0 – 0 g/km
+              </p>
+
+              <div class="info__precio">
+                <p class="p__info">
+                  <sup>1</sup>P.V.P. recomendado para península y Baleares. Incluye
+                  transporte, I.V.A. e impuesto de matriculación (IEDMT)
+                  calculado al tipo estatal aplicable según las emisiones de CO2
+                  del vehículo. El IEDMT puede variar en función de la Comunidad
+                  Autónoma donde se ubique su domicilio. Los precios aquí
+                  reflejados pueden sufrir modificaciones, y por tanto no son
+                  vinculantes.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="caracteristicas">
+        
+        <div class="valores">
+            <div class="aceleracion" >
+                <p class="numero__valor" id="aceleracion">4,8s</p>
+                <p class="info__valor">Aceleración 0-100 km/h con Launch Control</p>
+            </div>
+
+            <div class="potencia" >
+                <p class="numero__valor" id="potencia">300 kW / 408 CV</p>
+                <p class="info__valor">Potencia máxima (kW) / Potencia máxima (CV)</p>
+            </div>
+
+            <div class="velocidad">
+                <p class="numero__valor" id="velocidad">230 Km/H</p>
+                <p class="info__valor">Velocidad máxima</p>
+            </div>
+
+
+            <button class="boton__detalles">Todos los detalles técnicos</button>
+        </div>
+
+
+        <img class="car__frente" id="cocheFrontal" src="./cars/front/frente-taycan-berlina.avif" alt="">
+      </section>
+   
+   
+      <footer>
+        <img class="img__logo" src="./porsche-logo.svg" alt="porsche-logo">
+        <hr>
+        <div class="nav__footer">
+            <p class="p__footer">&copy; 2025 Porsche Ibérica, S.A.</p>
+            <a class="a__footer" href="#">Aviso Legal</a>
+            <a class="a__footer" href="#">Política de Cookies</a>
+            <a class="a__footer" href="#">Otros países</a>
+            <a class="a__footer" href="#">Open Source Software Notice</a>
+            <a class="a__footer" href="#">Sistema de Denuncia de Irregularidades</a>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>

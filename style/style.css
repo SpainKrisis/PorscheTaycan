@@ -1,0 +1,475 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Porsche400';
+    src: url(../fonts/Porsche\ Next-normal-400-100.ttf);
+}
+
+@font-face {
+    font-family: 'Porsche700';
+    src: url(../fonts/Porsche\ Next-normal-700-100.ttf);
+}
+
+:root{
+    --main-font: 'Porsche400';
+    --bold-font: 'Porsche700';
+}
+
+body {
+ background: black;
+ color: black;
+ -webkit-font-smoothing: antialiased;
+ width: 100%;
+ height: 100%;
+}
+
+body, input, button {
+ font-size: 16px;
+ font-family: var(--main-font);
+}
+
+button {
+ cursor: pointer;
+}
+
+/* --------------------------------------------------------------- */
+
+/* HEADER */
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 17px 80px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)100%);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.header__a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+.trilinear{
+    width: 30px;
+    height: 30px;
+    filter:invert();
+}
+
+.header__logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header__user{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user{
+    width: 30px;
+    height: 30px;
+    filter:invert();
+}
+
+/* --------------------------------------------------------------- */
+
+/* MAIN */
+
+sup{
+    font-size: 8px;
+}
+
+main{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 340px;
+}
+
+.hero__video{
+    pointer-events: none;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: -1;
+    width: 100vw;
+    height: 100vh;
+
+}
+
+.video__taycan{
+    max-width: 100%;
+}
+
+
+.hero__texto{
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.taycan__logo{
+    filter: invert();
+    width: 800px;
+}
+
+/* --------------------------------------------------------------- */
+
+
+.selector{
+    background-color: white;
+    width: 100vw;
+    padding: 100px;
+}
+
+.coche{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.img__coche{
+    width: 1200px;
+}
+
+
+.text__container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+}
+
+.modelo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.model__selector{
+    border: none;
+    background-color: white;
+}
+
+.model__selector:hover{
+    text-decoration: underline;
+}
+
+.model__selector.active {
+    text-decoration: underline;
+}
+
+.texto__inferior{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+h2{
+    font-size: 68px;
+    font-family:var(--main-font);
+}
+
+.p__inf{
+    font-size: 14px;
+    background-color: rgba(239, 239, 239, 1);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.precio{
+    font-family: var(--bold-font);
+    font-size: 16px;
+    padding: 10px;
+}
+
+.botones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.boton__cambiar{
+    background-color: white;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.boton__cambiar:hover{
+    background-color: black;
+    color: white;
+}
+
+.boton__config{
+    background-color: white;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.boton__config:hover{
+    background-color: black;
+    color: white;
+}
+
+.boton__semi{
+    background-color: white;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.boton__semi:hover{
+    background-color: black;
+    color: white;
+}
+
+.datos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.p__datos{
+    text-align: justify;
+    font-size: 14px;
+    width: 1100px;
+}
+
+.p__info{
+    text-align: justify;
+    font-size: 10px;
+    width: 1100px;
+}
+
+
+/* --------------------------------------------------------------- */
+
+.caracteristicas{
+    background-color: white;
+    width: 100vw;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+
+    padding: 100px;
+}
+
+.car__frente{
+    width: 750px;
+}
+
+.valores{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.numero__valor{
+    font-size: 40px;
+}
+
+.info__valor{
+    font-size: 14px;
+}
+
+.boton__detalles{
+    background-color: white;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+.boton__detalles:hover{
+    background-color: black;
+    color: white;
+}
+
+
+/* --------------------------------------------------------------- */
+
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+
+    position: bottom;
+    top: 150%;
+    left: 0;
+    z-index: -1;
+}
+
+.img__logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 16px;
+    filter:invert();
+}
+
+.nav__footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.p__footer{
+    color: white;
+}
+
+.a__footer{
+    color: white;
+}
+
+.a__footer:hover{
+    cursor: pointer;
+}
+
+
+/* --------------------------------------------------------------- */
+
+
+@media (max-width: 768px) {
+    
+    header{
+        padding: 15px 20px;
+    }
+
+    .p__menu{
+        display: none;
+    }
+
+    main{
+        margin-top: 100px;
+    }
+
+    .hero__video{
+        display: none;
+    }
+
+    .hero__texto{
+        position: static;
+        transform: none;
+        margin:40px 0 20px;
+    }
+
+    .taycan__logo{
+        width: 300px;
+    }
+
+    .selector{
+        padding: 40px 20px;
+    }
+
+    .coche{
+    position: static;
+    transform: none;
+    margin: 20px;
+    }
+
+    .img__coche{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .text__container{
+        margin-top: 20px;
+    }
+
+    .modelo{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .model__selector{
+        font-size: 16px;
+    }
+
+    h2{
+        font-size: 64px;
+    }
+
+    .precio{
+        text-align: center;
+    }
+
+    .botones{
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        align-items: center;
+    }
+
+    button{
+        width: 300px;
+    }
+
+    .p__datos{
+        width: 350px;
+        font-size: 12px;
+    }
+
+    .p__info{
+        width: 350px;
+        font-size: 8px;
+    }
+
+
+    .caracteristicas{
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 20px;
+    }
+
+    .car__frente{
+        width: 350px;
+        max-width: 400px;
+    }
+
+    .numero__valor{
+        font-size: 28px;
+    }
+
+    footer{
+        padding: 15px 20px;
+        font-size: 8px;
+    }
+}
